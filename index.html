@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>le petit magasin — Design Contemporain · Nevers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+    <a href="#catalogue" onclick="closeMobileMenu()">Catalogue</a>
+    <a href="#gallery"   onclick="closeMobileMenu()">Inspirations</a>
+    <a href="#avis"      onclick="closeMobileMenu()">Avis</a>
+    <a href="#devis"     onclick="closeMobileMenu()">Devis</a>
+    <a href="#contact"   onclick="closeMobileMenu()">Contact</a>
+</div>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+    <a href="#" class="nav-logo">le petit magasin</a>
+    <ul class="nav-links">
+        <li><a href="#catalogue">Catalogue</a></li>
+        <li><a href="#gallery">Inspirations</a></li>
+        <li><a href="#avis">Avis clients</a></li>
+        <li><a href="#brands">Marques</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#devis" class="nav-cta">Devis gratuit</a>
+    <button class="burger" id="burger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+    </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="hero-content">
+        <p class="hero-eyebrow">Nevers · Design Contemporain · Depuis 2004</p>
+        <h1 class="hero-title">le petit<br>magasin</h1>
+        <p class="hero-sub">mobilier · luminaires · <em>objets d'exception</em></p>
+        <div class="hero-actions">
+            <a href="#catalogue" class="btn-primary">Explorer le catalogue →</a>
+            <a href="#devis"     class="btn-secondary">Demander un devis</a>
+        </div>
+    </div>
+    <div class="scroll-hint">
+        <span>Défiler</span>
+        <div class="scroll-line"></div>
+    </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+    <div class="stats-inner">
+        <div class="reveal"><div class="stat-num" data-target="20">0</div><div class="stat-label">Années d'expertise</div></div>
+        <div class="reveal reveal-delay-1"><div class="stat-num" data-target="30">0</div><div class="stat-label">Marques partenaires</div></div>
+        <div class="reveal reveal-delay-2"><div class="stat-num" data-target="500">0</div><div class="stat-label">Pièces en showroom</div></div>
+        <div class="reveal reveal-delay-3"><div class="stat-num" data-target="98">0</div><div class="stat-label">% clients satisfaits</div></div>
+    </div>
+</div>
+
+<!-- CATALOGUE -->
+<section class="catalogue" id="catalogue">
+    <div class="section-head reveal">
+        <span class="section-label">Notre sélection</span>
+        <h2 class="section-title">Catalogue Design</h2>
+        <p class="section-desc">Des pièces choisies avec soin chez les plus grands créateurs contemporains. Chaque meuble raconte une histoire de forme et de matière.</p>
+    </div>
+    <div class="filter-tabs reveal">
+        <button class="filter-btn active" data-filter="all">Tout</button>
+        <button class="filter-btn" data-filter="mobilier">Mobilier</button>
+        <button class="filter-btn" data-filter="luminaire">Luminaires</button>
+        <button class="filter-btn" data-filter="salon">Salon</button>
+        <button class="filter-btn" data-filter="salle-a-manger">Salle à manger</button>
+        <button class="filter-btn" data-filter="bureau">Bureau</button>
+        <button class="filter-btn" data-filter="decoration">Décoration</button>
+    </div>
+    <div class="catalogue-grid" id="catalogueGrid">
+        <div class="cat-card reveal" data-category="mobilier salon">
+            <span class="cat-card-badge">Mobilier</span>
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700&q=80" alt="Canapé Togo" class="cat-card-img" loading="lazy">
+            <div class="cat-card-body">
+                <div class="cat-card-brand">Ligne Roset</div>
+                <div class="cat-card-name">Canapé Togo</div>
+                <div class="cat-card-desc">Icône du design français, confort absolu. Disponible en de nombreux coloris et tissus.</div>
+                <div class="cat-card-footer"><span class="cat-card-tag">Salon</span><div class="cat-card-arrow">→</div></div>
+            </div>
+        </div>
+        <div class="cat-card reveal reveal-delay-1" data-category="luminaire salon">
+            <span class="cat-card-badge">Luminaire</span>
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=700&q=80" alt="Arco Flos" class="cat-card-img" loading="lazy">
+            <div class="cat-card-body">
+                <div class="cat-card-brand">Flos</div>
+                <div class="cat-card-name">Lampadaire Arco</div>
+                <div class="cat-card-desc">Une arche sculpturale emblématique. Le luminaire qui définit un salon avec élégance.</div>
+                <div class="cat-card-footer"><span class="cat-card-tag">Luminaire</span><div class="cat-card-arrow">→</div></div>
+            </div>
+        </div>
+        <div class="cat-card reveal reveal-delay-2" data-category="mobilier salon">
+            <span class="cat-card-badge">Mobilier</span>
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=700&q=80" alt="Eames Chair" class="cat-card-img" loading="lazy">
+            <div class="cat-card-body">
+                <div class="cat-card-brand">Vitra</div>
+                <div class="cat-card-name">Eames Lounge Chair</div>
+                <div class="cat-card-desc">Le fauteuil le plus célèbre du XXe siècle. Un chef-d'œuvre de confort et d'élégance.</div>
+                <div class="cat-card-footer"><span class="cat-card-tag">Salon</span><div class="cat-card-arrow">→</div></div>
+            </div>
+        </div>
+        <div class="cat-card reveal" data-category="mobilier salle-a-manger">
+            <span class="cat-card-badge">Mobilier</span>
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700&q=80" alt="Table extensible" class="cat-card-img" loading="lazy">
+            <div class="cat-card-body">
+                <div class="cat-card-brand">Ligne Roset</div>
+                <div class="cat-card-name">Table Extensible</div>
+                <div class="cat-card-desc">Élégance et modularité. S'agrandit pour accueillir jusqu'à 12 convives sans perdre son âme.</div>
+                <div class="cat-card-footer"><span class="cat-card-tag">Salle à manger</span><div class="cat-card-arrow">→</div></div>
+            </div>
+        </div>
+        <div class="cat-card reveal reveal-delay-1" data-category="luminaire">
+            <span class="cat-card-badge">Luminaire</span>
+            <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=700&q=80" alt="Twiggy Foscarini" class="cat-card-img" loading="lazy">
+            <div class="cat-card-body">
+                <div class="cat-card-brand">Foscarini</div>
+                <div class="cat-card-name">Twiggy Arc</div>
+                <div class="cat-card-desc">Suspension sculpturale aux formes organiques. Diffuse une lumière douce et enveloppante.</div>
+                <div class="cat-card-footer"><span class="cat-card-tag">Luminaire</span><div class="cat-card-arrow">→</div></div>
+            </div>
+        </div>
+        <div class="cat-card reveal reveal-delay-2" data-category="mobilier salle-a-manger">
+            <span class="cat-card-badge">Mobilier</span>
+            <img src="https://images.unsplash.com/photo-1615529328331-f8917597711f?w=700&q=80" alt="Chaises Masters" class="cat-card-img" loading="lazy">
+            <div class="cat-card-body">
+                <div class="cat-card-brand">Kartell</div>
+                <div class="cat-card-name">Chaises Masters</div>
+                <div class="cat-card-desc">Hommage aux grands designers, disponibles en multiples coloris. Empilables et légères.</div>
+                <div class="cat-card-footer"><span class="cat-card-tag">Salle à manger</span><div class="cat-card-arrow">→</div></div>
+            </div>
+        </div>
+        <div class="cat-card reveal" data-category="mobilier bureau">
+            <span class="cat-card-badge">Bureau</span>
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700&q=80" alt="Bureau minimaliste" class="cat-card-img" loading="lazy">
+            <div class="cat-card-body">
+                <div class="cat-card-brand">Ligne Roset</div>
+                <div class="cat-card-name">Bureau Minimaliste</div>
+                <div class="cat-card-desc">Lignes épurées pour un espace de travail inspirant. Finitions bois et métal de haute qualité.</div>
+                <div class="cat-card-footer"><span class="cat-card-tag">Bureau</span><div class="cat-card-arrow">→</div></div>
+            </div>
+        </div>
+        <div class="cat-card reveal reveal-delay-1" data-category="luminaire bureau">
+            <span class="cat-card-badge">Luminaire</span>
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=700&q=80" alt="Tolomeo" class="cat-card-img" loading="lazy">
+            <div class="cat-card-body">
+                <div class="cat-card-brand">Artemide</div>
+                <div class="cat-card-name">Tolomeo</div>
+                <div class="cat-card-desc">L'incontournable lampe d'architecte. Précision et élégance pour votre espace de travail.</div>
+                <div class="cat-card-footer"><span class="cat-card-tag">Bureau</span><div class="cat-card-arrow">→</div></div>
+            </div>
+        </div>
+        <div class="cat-card reveal reveal-delay-2" data-category="decoration">
+            <span class="cat-card-badge">Décoration</span>
+            <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=700&q=80" alt="Objets Alessi" class="cat-card-img" loading="lazy">
+            <div class="cat-card-body">
+                <div class="cat-card-brand">Alessi</div>
+                <div class="cat-card-name">Objets de Caractère</div>
+                <div class="cat-card-desc">Accessoires design qui font la différence. Du fonctionnel transformé en œuvre d'art quotidienne.</div>
+                <div class="cat-card-footer"><span class="cat-card-tag">Décoration</span><div class="cat-card-arrow">→</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 3D SHOWCASE -->
+<section class="showcase">
+    <div class="showcase-inner">
+        <div class="showcase-visual reveal" id="showcaseVisual">
+            <div class="showcase-card-3d sc-main">
+                <img src="https://images.unsplash.com/photo-1556020685-ae41abfc9365?w=800&q=80" alt="Salon design">
+                <div class="sc-label">
+                    <div class="sc-label-cat">Mobilier · Vitra</div>
+                    <div class="sc-label-name">Espace Salon Signature</div>
+                </div>
+            </div>
+            <div class="showcase-card-3d sc-back1"><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=600&q=80" alt="Luminaire" loading="lazy"></div>
+            <div class="showcase-card-3d sc-back2"><img src="https://images.unsplash.com/photo-1615529328331-f8917597711f?w=500&q=80" alt="Salle à manger" loading="lazy"></div>
+        </div>
+        <div class="showcase-info">
+            <div class="section-head reveal">
+                <span class="section-label">Notre philosophie</span>
+                <h2 class="section-title">L'art de bien vivre</h2>
+                <p class="section-desc">Depuis 2004, nous sélectionnons les plus belles pièces du design contemporain mondial pour sublimer vos intérieurs.</p>
+            </div>
+            <div class="feature-item reveal reveal-delay-1">
+                <div class="feature-icon">✦</div>
+                <div><h4>Curation exclusive</h4><p>Chaque pièce est sélectionnée par nos experts après un processus rigoureux de choix esthétique et qualitatif.</p></div>
+            </div>
+            <div class="feature-item reveal reveal-delay-2">
+                <div class="feature-icon">⬡</div>
+                <div><h4>Conseil personnalisé</h4><p>Nos équipes vous accompagnent de la sélection jusqu'à l'installation pour un résultat parfait.</p></div>
+            </div>
+            <div class="feature-item reveal reveal-delay-3">
+                <div class="feature-icon">◈</div>
+                <div><h4>Marques d'exception</h4><p>Plus de 30 marques partenaires — Vitra, Ligne Roset, Cassina, Flos et bien d'autres icônes du design.</p></div>
+            </div>
+            <div class="reveal reveal-delay-4">
+                <a href="#devis" class="btn-primary" style="width:fit-content;">Demander un conseil gratuit</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+    <div class="section-head centered reveal">
+        <span class="section-label">Espaces & Ambiances</span>
+        <h2 class="section-title">Inspirations</h2>
+        <p class="section-desc">Trois univers soigneusement composés pour vous aider à visualiser et créer votre intérieur idéal.</p>
+    </div>
+    <div class="gallery-grid">
+        <a href="salon.html" class="gallery-item reveal">
+            <img src="https://i.ibb.co/5gd0q29h/Design-sans-titre-72.png" alt="Salon" loading="lazy">
+            <div class="gallery-overlay">
+                <div class="gallery-sub">Ambiances · 6 inspirations</div>
+                <div class="gallery-label">Salon</div>
+                <div class="gallery-arrow">Explorer <span>→</span></div>
+            </div>
+        </a>
+        <a href="salle-a-manger.html" class="gallery-item reveal reveal-delay-1">
+            <img src="https://i.ibb.co/rRCKRNnB/Design-sans-titre-73.png" alt="Salle à manger" loading="lazy">
+            <div class="gallery-overlay">
+                <div class="gallery-sub">Ambiances · 6 inspirations</div>
+                <div class="gallery-label">Salle à manger</div>
+                <div class="gallery-arrow">Explorer <span>→</span></div>
+            </div>
+        </a>
+        <a href="bureau.html" class="gallery-item reveal reveal-delay-2">
+            <img src="https://i.ibb.co/5X11ZrNJ/Design-sans-titre-71.png" alt="Bureau" loading="lazy">
+            <div class="gallery-overlay">
+                <div class="gallery-sub">Ambiances · 6 inspirations</div>
+                <div class="gallery-label">Bureau</div>
+                <div class="gallery-arrow">Explorer <span>→</span></div>
+            </div>
+        </a>
+        <a href="#catalogue" class="gallery-item reveal reveal-delay-1">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=700&q=80" alt="Chambre" loading="lazy">
+            <div class="gallery-overlay">
+                <div class="gallery-sub">Nouveauté</div>
+                <div class="gallery-label">Chambre</div>
+                <div class="gallery-arrow">Bientôt →</div>
+            </div>
+        </a>
+    </div>
+</section>
+
+<!-- AVIS -->
+<section class="avis" id="avis">
+    <div class="section-head centered reveal">
+        <span class="section-label">Témoignages</span>
+        <h2 class="section-title">Ce que disent<br>nos clients</h2>
+    </div>
+    <div class="avis-score reveal">
+        <div class="avis-big-num">4.9</div>
+        <div class="avis-score-right">
+            <div class="avis-score-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+            <div class="avis-score-label">Basé sur 127 avis clients</div>
+        </div>
+    </div>
+    <div class="avis-grid">
+        <div class="avis-card reveal">
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+            <div class="avis-text">Une équipe passionnée et des conseils vraiment personnalisés. Mon salon a été totalement transformé grâce à leur expertise.</div>
+            <div class="avis-author"><div class="avis-avatar">M</div><div><div class="avis-name">Marie-Claire D.</div><div class="avis-location">Nevers</div></div></div>
+        </div>
+        <div class="avis-card reveal reveal-delay-1">
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+            <div class="avis-text">J'ai enfin trouvé mon canapé Togo ! Le magasin expose des pièces qu'on ne voit nulle part ailleurs dans la région. Accueil chaleureux.</div>
+            <div class="avis-author"><div class="avis-avatar">T</div><div><div class="avis-name">Thomas R.</div><div class="avis-location">Bourges</div></div></div>
+        </div>
+        <div class="avis-card reveal reveal-delay-2">
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+            <div class="avis-text">Le petit magasin c'est une vraie adresse ! Les conseillères sont de véritables expertes, le devis était clair et la livraison parfaite.</div>
+            <div class="avis-author"><div class="avis-avatar">S</div><div><div class="avis-name">Sophie & Marc L.</div><div class="avis-location">Moulins</div></div></div>
+        </div>
+        <div class="avis-card reveal">
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+            <div class="avis-text">Des luminaires Flos et Artemide exposés en vrai, ça change tout ! On peut voir l'effet de l'éclairage réel. Indispensable avant d'acheter.</div>
+            <div class="avis-author"><div class="avis-avatar">J</div><div><div class="avis-name">Jacques F.</div><div class="avis-location">Decize</div></div></div>
+        </div>
+        <div class="avis-card reveal reveal-delay-1">
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+            <div class="avis-text">20 ans qu'ils sont là et ça se voit ! La sélection évolue, les conseils sont toujours pertinents. Une véritable institution locale du design.</div>
+            <div class="avis-author"><div class="avis-avatar">A</div><div><div class="avis-name">Amélie G.</div><div class="avis-location">Nevers</div></div></div>
+        </div>
+        <div class="avis-card reveal reveal-delay-2">
+            <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+            <div class="avis-text">Parfait pour un cadeau. J'ai demandé conseil pour un luminaire Foscarini, ils ont pris le temps de tout m'expliquer. Résultat magnifique !</div>
+            <div class="avis-author"><div class="avis-avatar">P</div><div><div class="avis-name">Pierre-Antoine V.</div><div class="avis-location">Varennes-Vauzelles</div></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- DEVIS -->
+<section class="devis" id="devis">
+    <div class="devis-inner">
+        <div class="devis-info reveal">
+            <span class="section-label">Devis gratuit</span>
+            <h2 class="section-title">Concrétisons<br>votre projet</h2>
+            <p>Partagez-nous votre projet d'aménagement. Notre équipe vous répond sous 24h avec un devis personnalisé et des conseils sur mesure.</p>
+            <h3>Comment ça marche ?</h3>
+            <div class="devis-steps">
+                <div class="devis-step"><div class="step-num">1</div><div><h5>Décrivez votre projet</h5><p>Remplissez le formulaire en indiquant vos besoins, votre espace et votre budget approximatif.</p></div></div>
+                <div class="devis-step"><div class="step-num">2</div><div><h5>Consultation personnalisée</h5><p>Notre équipe analyse votre demande et prépare une sélection adaptée à votre projet.</p></div></div>
+                <div class="devis-step"><div class="step-num">3</div><div><h5>Devis détaillé sous 24h</h5><p>Vous recevez un devis clair avec nos recommandations et l'invitation à visiter notre showroom.</p></div></div>
+            </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+            <form class="devis-form" id="devisForm" onsubmit="submitDevis(event)">
+                <div class="form-row">
+                    <div class="form-group"><label>Prénom *</label><input type="text" placeholder="Votre prénom" required></div>
+                    <div class="form-group"><label>Nom *</label><input type="text" placeholder="Votre nom" required></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Email *</label><input type="email" placeholder="votre@email.fr" required></div>
+                    <div class="form-group"><label>Téléphone</label><input type="tel" placeholder="06 xx xx xx xx"></div>
+                </div>
+                <div class="form-group">
+                    <label>Type de projet *</label>
+                    <select required>
+                        <option value="" disabled selected>Sélectionnez</option>
+                        <option>Aménagement salon</option>
+                        <option>Salle à manger</option>
+                        <option>Bureau / Espace de travail</option>
+                        <option>Chambre</option>
+                        <option>Pièce complète</option>
+                        <option>Luminaires</option>
+                        <option>Objets & Décoration</option>
+                        <option>Autre / Multi-pièces</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Budget approximatif</label>
+                    <select>
+                        <option value="" disabled selected>Votre budget</option>
+                        <option>Moins de 1 000 €</option>
+                        <option>1 000 – 3 000 €</option>
+                        <option>3 000 – 8 000 €</option>
+                        <option>8 000 – 20 000 €</option>
+                        <option>Plus de 20 000 €</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>Décrivez votre projet</label><textarea placeholder="Parlez-nous de votre espace, de vos envies, de votre style…"></textarea></div>
+                <p class="form-note">* Champs obligatoires. Vos données sont utilisées uniquement pour répondre à votre demande.</p>
+                <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">Envoyer ma demande →</button>
+                <div class="form-success" id="formSuccess">✦ Merci ! Votre demande a bien été envoyée.<br>Nous vous répondons sous 24h.</div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- MARQUES -->
+<section class="brands" id="brands">
+    <div class="section-head centered reveal">
+        <span class="section-label">Nos partenaires</span>
+        <h2 class="section-title">Marques d'exception</h2>
+        <p class="section-desc">Une sélection rigoureuse des meilleurs créateurs du design contemporain mondial, disponible en showroom à Nevers.</p>
+    </div>
+    <div class="brands-grid">
+        <div class="brand-card reveal"><h3>Mobilier</h3><ul class="brand-list"><li>Ligne Roset</li><li>Vitra</li><li>Knoll</li><li>Cassina</li><li>Magis</li><li>Kartell</li><li>Driade</li><li>Moroso</li><li>Fermob</li><li>Tolix</li></ul></div>
+        <div class="brand-card reveal reveal-delay-1"><h3>Luminaires</h3><ul class="brand-list"><li>Artemide</li><li>Flos</li><li>Foscarini</li><li>Fontana Arte</li><li>Ingo Maurer</li><li>Luce Plan</li><li>Martinelli Luce</li><li>Belux</li></ul></div>
+        <div class="brand-card reveal reveal-delay-2"><h3>Objets & Déco</h3><ul class="brand-list"><li>Alessi</li><li>Marimekko</li><li>Memphis Milano</li><li>Home Spirit</li><li>Tapis contemporains</li><li>Accessoires design</li></ul></div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <div class="section-head reveal">
+        <span class="section-label">Nous trouver</span>
+        <h2 class="section-title">Visitez<br>notre showroom</h2>
+        <p class="section-desc">Venez découvrir en vrai les pièces qui feront votre intérieur. Un espace unique où chaque coin révèle une nouvelle découverte.</p>
+    </div>
+    <div class="contact-inner">
+        <div class="contact-info">
+            <div class="info-block reveal"><h4>Adresse</h4><p>66 rue de la Préfecture<br>58000 Nevers, France</p></div>
+            <div class="info-block reveal reveal-delay-1"><h4>Téléphone</h4><a href="tel:0386614148">03 86 61 41 48</a><a href="tel:0960453463">09 60 45 34 63</a></div>
+            <div class="info-block reveal reveal-delay-2">
+                <h4>Horaires d'ouverture</h4>
+                <div class="horaires-grid">
+                    <span class="jour">Mercredi – Vendredi</span><span class="heure">14h – 19h</span>
+                    <span class="jour">Samedi</span><span class="heure">10h–12h · 14h–19h</span>
+                    <span class="jour ferme">Dimanche – Mardi</span><span class="heure ferme">Fermé</span>
+                </div>
+            </div>
+            <div class="info-block reveal reveal-delay-3"><h4>Réseaux sociaux</h4><a href="https://www.instagram.com/le.petit.magasin.nevers/" target="_blank">Instagram → @le.petit.magasin.nevers</a></div>
+        </div>
+        <div class="map-placeholder reveal reveal-delay-1">
+            <div class="map-pin">📍</div>
+            <div class="map-address">66 rue de la Préfecture</div>
+            <div class="map-city">58000 Nevers · Bourgogne</div>
+            <a href="https://maps.google.com/?q=66+rue+de+la+Prefecture+Nevers" target="_blank" class="map-btn">Ouvrir dans Maps →</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-inner">
+        <div class="footer-logo">le petit magasin</div>
+        <div class="footer-links">
+            <a href="#catalogue">Catalogue</a>
+            <a href="#gallery">Inspirations</a>
+            <a href="#devis">Devis</a>
+            <a href="#contact">Contact</a>
+            <a href="https://www.instagram.com/le.petit.magasin.nevers/" target="_blank">Instagram</a>
+        </div>
+        <div class="footer-info">© 2026 le petit magasin · Tous droits réservés</div>
+    </div>
+</footer>
+
+<!-- TOAST -->
+<div class="suggestion-toast" id="toast">
+    <button class="toast-close" onclick="closeToast()">×</button>
+    <div class="toast-icon" id="toastIcon">✦</div>
+    <div>
+        <div class="toast-title" id="toastTitle">Le saviez-vous ?</div>
+        <div class="toast-text"  id="toastText">Le canapé Togo de Ligne Roset est disponible en showroom !</div>
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
